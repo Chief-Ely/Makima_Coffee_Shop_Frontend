@@ -1,0 +1,9 @@
+body {
+  background: #f8f9fa;
+}
+
+/* center the card a little */
+.auth-card {
+  max-width: 480px;
+  margin: 0 auto;
+}

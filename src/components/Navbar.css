@@ -1,0 +1,14 @@
+.navbar .nav-link {
+  color: #f8f9fa !important;
+  transition: color 0.3s ease;
+}
+
+.navbar .nav-link:hover {
+  color: #ffc107 !important;
+}
+
+.navbar .nav-link.active {
+  color: #ffc107 !important;
+  font-weight: 600;
+  text-decoration: underline;
+}
